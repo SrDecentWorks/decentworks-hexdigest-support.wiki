@@ -36,17 +36,17 @@ gem build decentworks-hexdigest-support.gemsp
 
 ## 動作確認
 
-```bash
+```
 bundle exec bin/console
 ```
 
-```ruby
+```
 gem "decentworks-hexdigest-support", path: "~/Documents/rubymine/decentworks-hexdigest-support"
 ```
 
 ## 公開
 
-```bash
+```
 gem push decentworks-hexdigest-support-x.x.x.gem
 ```
 

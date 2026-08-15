@@ -9,13 +9,13 @@
 # ブランチ管理
 
 ```
-main                     ← 常にリリース済み(RubyGemsに公開済み)の状態
-  └─ release/vx.x.x       ← マイルストーン用の一時的な作業ブランチ
-       ├─ feature/issue/nnnn-fix-xxx     ← issue対応ブランチ
+main ← 常にリリース済み(RubyGemsに公開済み)の状態
+  └─ release/vx.x.x ← マイルストーン用の一時的な作業ブランチ
+       ├─ feature/issue/nnnn-fix-xxx ← issue対応ブランチ
        ├─ feature/issue/nnnn-add-yyy
        └─ feature/issue/nnnn-refactor-zzz
-  └─ hotfix/vx.x.x       ← Hotfix用の一時的な作業ブランチ
-       ├─ hotfix/issue/nnnn-fix-xxx     ← issue対応ブランチ
+  └─ hotfix/vx.x.x ← Hotfix用の一時的な作業ブランチ
+       ├─ hotfix/issue/nnnn-fix-xxx ← issue対応ブランチ
        ├─ hotfix/issue/nnnn-add-yyy
        └─ hotfix/issue/nnnn-refactor-zzz
 ```

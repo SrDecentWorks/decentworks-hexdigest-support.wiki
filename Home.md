@@ -22,6 +22,24 @@ main                     ← 常にリリース済み(RubyGemsに公開済み)�
 
 # gem
 
+## gem_push_key
+
 ```bash
 export GEM_HOST_API_KEY=【gem_push_key】
+```
+
+## ビルド
+
+```bash
+gem build decentworks-hexdigest-support.gemsp
+```
+
+### 動作確認
+
+```bash
+bundle exec bin/console
+```
+
+```rails
+gem "decentworks-hexdigest-support", path: "~/Documents/rubymine/decentworks-hexdigest-support"
 ```

@@ -1,6 +1,6 @@
 # バージョン管理
 
-- バージョン番号の決め方メジャーバージョン（X.0.0）: 互換性のない大きな変更や仕様変更をしたとき
+- メジャーバージョン（X.0.0）: 互換性のない大きな変更や仕様変更をしたとき
 - マイナーバージョン（0.X.0）: 互換性を保ったまま機能を追加したとき
 - パッチバージョン（0.0.X）: 互換性を保ったまま不具合（バグ）を修正したとき
 
@@ -18,4 +18,10 @@ main                     ← 常にリリース済み(RubyGemsに公開済み)�
        ├─ hotfix/vx.x.x/issue/nnnn-fix-xxx     ← issue対応ブランチ
        ├─ hotfix/vx.x.x/issue/nnnn-add-yyy
        └─ hotfix/vx.x.x/issue/nnnn-refactor-zzz
+```
+
+# gem
+
+```bash
+export GEM_HOST_API_KEY=【gem_push_key】
 ```

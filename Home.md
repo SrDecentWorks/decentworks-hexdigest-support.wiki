@@ -34,12 +34,20 @@ export GEM_HOST_API_KEY=【gem_push_key】
 gem build decentworks-hexdigest-support.gemsp
 ```
 
-### 動作確認
+## 動作確認
 
 ```bash
 bundle exec bin/console
 ```
 
-```rails
+```ruby
 gem "decentworks-hexdigest-support", path: "~/Documents/rubymine/decentworks-hexdigest-support"
 ```
+
+## 公開
+
+```bash
+gem push decentworks-hexdigest-support-x.x.x.gem
+```
+
+- 確認コード（MFA）が必要

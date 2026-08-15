@@ -24,7 +24,7 @@ main                     ← 常にリリース済み(RubyGemsに公開済み)�
 
 ## gem_push_key
 
-```bash
+```
 export GEM_HOST_API_KEY=【gem_push_key】
 ```
 
